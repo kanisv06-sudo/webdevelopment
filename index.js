@@ -1,17 +1,24 @@
-let date = new Date()
-console.log(kani);
-// document.getElementById('date').innerHTML = date.getDate()d
-document.getElementById('kani').innerHTML = date.getdate()
-
-let product = 'samsung'
-let usersearch = 'samsung'
-// console.log(username.length);
-// console.log(username.toUpperCase());
-// console.log(product.toLowerCase());
-// console.log(product.trim().length);
-// console.log(usersearch.trim().length());
-
-
-
-
-
+function addfun() {
+    let value1=document.getElementById("value1").value
+    let value2=document.getElementById("value2").value
+    let output = Number(value1)+Number(value2)
+    document.getElementById("kani").innerHTML=output
+}
+function subfun(){
+       let value1=document.getElementById("value1").value
+    let value2=document.getElementById("value2").value
+    let output = Number(value1)-Number(value2)
+    document.getElementById("kani").innerHTML=output
+}
+function mulfun(){
+    let value1=document.getElementById("value1").value
+    let value2=document.getElementById("value2").value
+    let output = Number(value1)*Number(value2)
+    document.getElementById("kani").innerHTML=output
+}
+function divfun(){
+    let value1=document.getElementById("value1").value
+    let value2=document.getElementById("value2").value
+    let output = Number(value1)/Number(value2)
+    document.getElementById("kani").innerHTML=output
+}
