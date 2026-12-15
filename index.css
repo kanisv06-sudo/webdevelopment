@@ -1,0 +1,16 @@
+ nav{
+    display:flex;
+    justify-content: left;
+    justify-content: space-between;
+    height:100px;
+    background-color:rgb(158,208,251);
+    justify-content:space-between;
+    align-items:center;
+    padding-left:30px;
+    padding-right:30px;
+    text-align: center;
+    font-size: top;
+}
+h1{
+    background-color: blue;
+}
